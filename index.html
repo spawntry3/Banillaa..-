@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BANILLA — Пекарня</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="./assets/bread.png">
+</head>
+<body>
+  <div class="page">
+
+    <header class="site-header">
+  <div class="container header-row">
+    <div class="logo">
+      <a href="./index.html">BANILLA</a>
+    </div>
+
+    <nav id="navMenu" class="main-nav">
+      <a href="#products">Продукты</a>
+      <a href="#about">О нас</a>
+      <a href="#how">Как это работает</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+
+    <div class="actions">
+      <button class="btn btn-secondary" id="loginBtn">Вход</button>
+      <button class="btn btn-primary" id="cartBtn">🛒 Корзина</button>
+      <button class="btn btn-accent" id="payBtn" data-amount="1000">Заказать</button>
+
+      <!-- единственный бургер -->
+      <button id="burger" class="burger" aria-expanded="false" aria-label="Открыть меню">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Свежое тесто — пеките как профессионал</h1>
+          <p>Экономьте время и наслаждайтесь результатом уровня пекарни у себя дома. Ручное тесто, быстро замороженное для сохранения свежести.</p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary large">Хиты продаж</a>
+            <a href="#how" class="link-ghost">Как это работает →</a>
+          </div>
+          <ul class="hero-features">
+            <li>✅ Натуральные ингредиенты</li>
+            <li>✅ Готово за считанные минуты</li>
+            <li>✅ Бесплатная доставка от $40</li>
+          </ul>
+        </div>
+        <div class="hero-image">
+          <img src="./assets/dough.jpg" alt="Свежое тесто на доске">
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="products">
+      <div class="container">
+        <h2 class="section-title">Популярное тесто</h2>
+        <div class="cards">
+
+          <article class="card" data-id="puff" data-price="650">
+            <img src="./assets/puff-pastry.jpg" alt="Слоёное тесто">
+            <h3>Слоёное тесто</h3>
+            <p class="price">$6.50 / упаковка</p>
+            <p class="card-desc">Лёгкие, слоистые слои — идеально для круассанов и пирожков.</p>
+            <div class="card-actions">
+              <a href="puff.html" class="btn btn-outline small">Детали</a>
+              <button class="btn btn-primary small add-to-cart">Добавить</button>
+            </div>
+          </article>
+
+          <article class="card" data-id="pizza" data-price="400">
+            <img src="./assets/classic-pizza.jpeg" alt="Тесто для пиццы">
+            <h3>Классическое тесто для пиццы</h3>
+            <p class="price">$4.00 / упаковка</p>
+            <p class="card-desc">Эластичное и воздушное — приготовьте аутентичную пиццу у себя дома.</p>
+            <div class="card-actions">
+              <a href="pizza.html" class="btn btn-outline small">Детали</a>
+              <button class="btn btn-primary small add-to-cart">Добавить</button>
+            </div>
+          </article>
+
+          <article class="card" data-id="brioche" data-price="700">
+            <img src="./assets/brioche-dough.jpg" alt="Тесто для бриоши">
+            <h3>Тесто для бриоши</h3>
+            <p class="price">$7.00 / упаковка</p>
+            <p class="card-desc">Нежное и воздушное тесто для выпечки премиум-класса.</p>
+            <div class="card-actions">
+              <a href="brioche.html" class="btn btn-outline small">Детали</a>
+              <button class="btn btn-primary small add-to-cart">Добавить</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="how">
+      <div class="container">
+        <h2 class="section-title">Как работает BANILLA?</h2>
+        <div class="steps">
+          <div class="step"><div class="step-number">1</div><h4>Выберите тесто</h4><p>Широкий выбор: от слоёного до заквасочного.</p></div>
+          <div class="step"><div class="step-number">2</div><h4>Разморозьте</h4><p>30–60 минут при комнатной температуре или щадящая разморозка в духовке.</p></div>
+          <div class="step"><div class="step-number">3</div><h4>Испеките</h4><p>Следуйте простым инструкциям и наслаждайтесь.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">Об BANILLA</h2>
+          <p>BANILLA — это тесто профессионального качества для дома. Мы сотрудничаем с ремесленными пекарнями, замораживаем тесто в момент свежести и доставляем по всему городу.</p>
+          <ul class="about-list">
+            <li>Малые партии</li>
+            <li>Местные ингредиенты</li>
+            <li>Прозрачный состав</li>
+          </ul>
+          <a href="about.html" class="btn btn-outline mt-20">Изучить больше</a>
+        </div>
+        <div class="about-image"><img src="./assets/bakery.jpg" alt="Кухня пекарни"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container cta-row">
+        <div>
+          <h3>Готовы испечь что-то невероятное?</h3>
+          <p>Сделайте заказ и получите 10% скидку на первую покупку.</p>
+        </div>
+        <div><button class="btn btn-primary large">Получить скидку</button></div>
+      </div>
+    </section>
+
+    <!-- Map -->
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8222.116220450696!2d76.92212454889224!3d43.23135977475446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38836edefaa4efdd%3A0x9e5f5e1b9747cc1c!2z0JDRgS3QnNCQ0KA!5e0!3m2!1sru!2skz!4v1758123573628!5m2!1sru!2skz"
+        width="100%" height="450" style="border:0;" allowfullscreen loading="lazy"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo logo-footer">BANILLA</div>
+          <p>Handmade-inspired dough. Delivered fresh.</p>
+          <p class="muted">© 2025 BANILLA. All rights reserved.</p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>Email: hello@banilla.example</p>
+          <p>Телефон: +1 (555) 123-4567</p>
+        </div>
+        <div>
+          <h4>Соцсети</h4>
+          <p class="muted">Instagram · Facebook · TikTok</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Модалки -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Вход</h2>
+      <form id="loginForm">
+        <input type="text" name="username" placeholder="Логин" required>
+        <input type="password" name="password" placeholder="Пароль" required>
+        <button type="submit" class="btn btn-primary">Войти</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="payModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Оплата заказа</h2>
+      <form id="paymentForm">
+        <input type="text" name="card" placeholder="Номер карты" required>
+        <input type="text" name="exp" placeholder="MM/YY" required>
+        <input type="text" name="cvv" placeholder="CVV" required>
+        <button type="submit" class="btn btn-primary">Оплатить</button>
+      </form>
+      <p id="paymentResult" style="display:none; margin-top:10px;"></p>
+    </div>
+  </div>
+
+  <div class="modal" id="cartModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>🛒 Ваша корзина</h2>
+      <ul id="cartItems"></ul>
+      <p><strong>Итого: <span id="cartTotal">0</span> </strong></p>
+      <button id="checkoutBtn" class="btn btn-primary">Перейти к оплате</button>
+    </div>
+  </div>
+
+  <!-- Подключение JS -->
+  <script src="index.js"></script>
+
+<div id="sideMenu" class="side-menu">
+  <nav>
+    <a href="#products">Продукты</a>
+    <a href="#about">О нас</a>
+    <a href="#how">Как это работает</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+  <button id="closeMenu" class="close-btn">Закрыть</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Личный кабинет — BANILLA</title>
+    <meta name="description" content="Управляйте заказами и профилем в личном кабинете пекарни BANILLA">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./assets/bread.png">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <div class="logo">
+                <a href="./index.html">BANILLA</a>
+            </div>
+
+
+        <button id="burger" class="burger" aria-expanded="false" aria-label="Открыть меню">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        </button>
+
+            <nav id="navMenu" class="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="#orders">Мои заказы</a>
+                <a href="#profile">Профиль</a>
+                <a href="#settings">Настройки</a>
+            </nav>
+            <div class="actions">
+                <span class="user-greeting">Привет, <span id="userName">Гость</span>!</span>
+                <a href="#" class="btn btn-secondary" id="logoutBtn">Выйти</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Добро пожаловать, <span id="dashboardUserName">Гость</span>!</h1>
+                <p class="muted">Управляйте своими заказами и личными данными.</p>
+            </div>
+
+            <section id="orders" class="dashboard-section orders-grid">
+                <h2>Ваши заказы</h2>
+                <div class="orders-list" id="ordersList">
+                    <!-- Заказы будут добавляться динамически через JS -->
+                </div>
+                <p class="no-orders-message" id="noOrdersMessage">Пока заказов нет. Перейдите в <a href="index.html#products">каталог</a>, чтобы оформить покупку.</p>
+            </section>
+
+            <section id="profile" class="dashboard-section">
+                <h2>Профиль</h2>
+                <div class="profile-card">
+                    <div class="profile-info" id="profileInfo">
+                        <p><strong>Имя:</strong> <span id="profileName">Не указано</span></p>
+                        <p><strong>Email:</strong> <span id="profileEmail">Не указано</span></p>
+                        <p><strong>Телефон:</strong> <span id="profilePhone">Не указано</span></p>
+                    </div>
+                    <button class="btn btn-outline" id="editProfileBtn">Редактировать</button>
+                </div>
+            </section>
+
+            <section id="settings" class="dashboard-section">
+                <h2>Настройки</h2>
+                <div class="settings-actions">
+                    <button class="btn btn-outline" id="changePasswordBtn">Изменить пароль</button>
+                    <button class="btn btn-outline" id="manageSubscriptionBtn">Управление подпиской</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="logo logo-footer">BANILLA</div>
+                <p>Вдохновлённое handmade тесто. Доставляется свежим.</p>
+                <p class="muted">© 2025 BANILLA. Все права защищены.</p>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Email: hello@banilla.example</p>
+                <p>Телефон: +7 (777) 123-4567</p>
+            </div>
+            <div>
+                <h4>Следите за нами</h4>
+                <p class="muted">Instagram · Facebook · TikTok</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно редактирования профиля -->
+    <div class="modal" id="editProfileModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Редактировать профиль</h2>
+            <form id="editProfileForm">
+                <input type="text" name="name" placeholder="Имя" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="tel" name="phone" placeholder="Телефон" pattern="\+?[0-9]{10,12}">
+                <button type="submit" class="btn btn-primary">Сохранить</button>
+            </form>
+            <p id="editProfileResult" style="display:none; margin-top:10px;"></p>
+        </div>
+    </div>
+
+    <!-- Модальное окно смены пароля -->
+    <div class="modal" id="changePasswordModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Изменить пароль</h2>
+            <form id="changePasswordForm">
+                <input type="password" name="currentPassword" placeholder="Текущий пароль" required>
+                <input type="password" name="newPassword" placeholder="Новый пароль" required>
+                <button type="submit" class="btn btn-primary">Изменить</button>
+            </form>
+            <p id="changePasswordResult" style="display:none; margin-top:10px;"></p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
